@@ -1,4 +1,4 @@
-# Model - faster-rcnn 2020-07-05
+# Model - faster-rcnn 2020-07-05 [production model]
 ### Validation data-set
 ```DONE (t=0.36s).
 Accumulating evaluation results...
